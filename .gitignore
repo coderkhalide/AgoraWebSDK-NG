@@ -4,3 +4,4 @@ build/
 *.log
 .DS_Store
 package.json
+config.bat
